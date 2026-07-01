@@ -1,4 +1,4 @@
-📊 Analytics Project
+📊 Python Analytics Pipeline: Data Cleaning, EDA & Visualization
 
 📌 Overview
 
